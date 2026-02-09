@@ -1,0 +1,68 @@
+{
+  "order_number": "7073075485",
+  "order_date": "29.12.2025",
+  "buyer_name": "Kaufland Dienstleistung GmbH&Co. KG",
+  "buyer_gln": "4005774000009",
+  "buyer_address": "Postfach 1155, 74148 Neckarsulm",
+  "supplier_name": "H. und W. Schmänk GmbH & Co.KG",
+  "supplier_id": "1160970",
+  "delivery_address": "Kaufland Dienstleistungszentrum, Am Rödertor 9, 97499 DONNERSDORF",
+  "delivery_gln": "4300175690768",
+  "items": [
+    {
+      "article_id": null,
+      "supplier_article_id": "560965549001",
+      "gtin": "4053855519766",
+      "product_name": "CAS.MF- Bettwäsche NG Ginko",
+      "material": null,
+      "size_code": null,
+      "dimensions": null,
+      "quantity": 32,
+      "color_quantities": []
+    },
+    {
+      "article_id": "01110860",
+      "supplier_article_id": "40500",
+      "gtin": "4053855266813",
+      "product_name": "CAS.BW- Bettwäsche ÜG WD grau/silber",
+      "material": null,
+      "size_code": "40500",
+      "dimensions": null,
+      "quantity": 18,
+      "color_quantities": [
+        {
+          "color_code": "020",
+          "quantity": 18
+        }
+      ]
+    },
+    {
+      "article_id": "01129614",
+      "supplier_article_id": "40500",
+      "gtin": "4053855528249",
+      "product_name": "CAS.Renforce-Kissenhüllen 2x 40x80 grau",
+      "material": null,
+      "size_code": "40500",
+      "dimensions": "2x 40x80",
+      "quantity": 15,
+      "color_quantities": [
+        {
+          "color_code": "017",
+          "quantity": 15
+        }
+      ]
+    },
+    {
+      "article_id": null,
+      "supplier_article_id": "77110019040",
+      "gtin": "4053855476649",
+      "product_name": "CAS.Jersey Spannbettlaken NG Nimbus",
+      "material": null,
+      "size_code": null,
+      "dimensions": null,
+      "quantity": 31,
+      "color_quantities": []
+    }
+  ],
+  "total_quantity": 96
+}

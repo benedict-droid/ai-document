@@ -1,0 +1,249 @@
+{
+  "order_number": null,
+  "order_date": "10.11.25",
+  "buyer_name": "Wäschepoint im Stöckle Outlet",
+  "buyer_gln": null,
+  "buyer_address": "Wäschepoint GmbH & Co .KG.\nIm Stöckle Outlet\nPaderborner Tor 104\nIndustriestr. 32\n34414 Warburg\n71272 Renningen",
+  "supplier_name": "Biberna",
+  "supplier_id": null,
+  "delivery_address": null,
+  "delivery_gln": null,
+  "items": [
+    {
+      "article_id": null,
+      "supplier_article_id": "77144",
+      "gtin": null,
+      "product_name": null,
+      "material": null,
+      "size_code": "040",
+      "dimensions": "100/200",
+      "quantity": null,
+      "color_quantities": []
+    },
+    {
+      "article_id": null,
+      "supplier_article_id": "77144",
+      "gtin": null,
+      "product_name": null,
+      "material": null,
+      "size_code": "041",
+      "dimensions": "140/200",
+      "quantity": null,
+      "color_quantities": []
+    },
+    {
+      "article_id": null,
+      "supplier_article_id": "77144",
+      "gtin": null,
+      "product_name": null,
+      "material": null,
+      "size_code": "046",
+      "dimensions": "60/120 - 70/140",
+      "quantity": null,
+      "color_quantities": []
+    },
+    {
+      "article_id": null,
+      "supplier_article_id": "77144",
+      "gtin": null,
+      "product_name": null,
+      "material": null,
+      "size_code": "087",
+      "dimensions": "180/200",
+      "quantity": null,
+      "color_quantities": []
+    },
+    {
+      "article_id": null,
+      "supplier_article_id": "77144",
+      "gtin": null,
+      "product_name": null,
+      "material": null,
+      "size_code": "210",
+      "dimensions": "80/80",
+      "quantity": null,
+      "color_quantities": []
+    },
+    {
+      "article_id": null,
+      "supplier_article_id": "77144",
+      "gtin": null,
+      "product_name": null,
+      "material": null,
+      "size_code": "211",
+      "dimensions": "40/40",
+      "quantity": 11,
+      "color_quantities": [
+        {
+          "color_code": "017",
+          "quantity": 1
+        },
+        {
+          "color_code": "020",
+          "quantity": 0
+        },
+        {
+          "color_code": "019",
+          "quantity": 2
+        },
+        {
+          "color_code": "018",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "article_id": null,
+      "supplier_article_id": "77144",
+      "gtin": null,
+      "product_name": null,
+      "material": null,
+      "size_code": "235",
+      "dimensions": "40/80",
+      "quantity": 21,
+      "color_quantities": [
+        {
+          "color_code": "017",
+          "quantity": 2
+        },
+        {
+          "color_code": "020",
+          "quantity": 1
+        },
+        {
+          "color_code": "019",
+          "quantity": 2
+        },
+        {
+          "color_code": "018",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "article_id": null,
+      "supplier_article_id": "77866",
+      "gtin": null,
+      "product_name": "Jersey -Elastic 97%Baumwolle 3% Elasthan",
+      "material": null,
+      "size_code": "340",
+      "dimensions": "100/200",
+      "quantity": 53,
+      "color_quantities": [
+        {
+          "color_code": "019",
+          "quantity": 1
+        },
+        {
+          "color_code": "018",
+          "quantity": 0
+        },
+        {
+          "color_code": "017",
+          "quantity": 1
+        },
+        {
+          "color_code": "020",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "article_id": null,
+      "supplier_article_id": "77866",
+      "gtin": null,
+      "product_name": "Jersey -Elastic 97%Baumwolle 3% Elasthan",
+      "material": null,
+      "size_code": "388",
+      "dimensions": "120/200",
+      "quantity": 41,
+      "color_quantities": [
+        {
+          "color_code": "017",
+          "quantity": 1
+        },
+        {
+          "color_code": "020",
+          "quantity": 1
+        },
+        {
+          "color_code": "019",
+          "quantity": 0
+        }
+      ]
+    },
+    {
+      "article_id": null,
+      "supplier_article_id": "77866",
+      "gtin": null,
+      "product_name": "Jersey -Elastic 97%Baumwolle 3% Elasthan",
+      "material": null,
+      "size_code": "341",
+      "dimensions": "140/200",
+      "quantity": 45,
+      "color_quantities": [
+        {
+          "color_code": "017",
+          "quantity": 1
+        },
+        {
+          "color_code": "020",
+          "quantity": 1
+        },
+        {
+          "color_code": "019",
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "article_id": null,
+      "supplier_article_id": "77640",
+      "gtin": null,
+      "product_name": "Boxspring-Spannbetttuch",
+      "material": "95% Baumwolle 5% Elasthan",
+      "size_code": "340",
+      "dimensions": "100/200 (25-40cm)",
+      "quantity": 26,
+      "color_quantities": [
+        {
+          "color_code": "019",
+          "quantity": 0
+        },
+        {
+          "color_code": "018",
+          "quantity": 2
+        },
+        {
+          "color_code": "017",
+          "quantity": 6
+        }
+      ]
+    },
+    {
+      "article_id": null,
+      "supplier_article_id": "77640",
+      "gtin": null,
+      "product_name": "Boxspring-Spannbetttuch",
+      "material": "95% Baumwolle 5% Elasthan",
+      "size_code": "341",
+      "dimensions": "140/200 (25-40cm)",
+      "quantity": 9,
+      "color_quantities": [
+        {
+          "color_code": "019",
+          "quantity": 5
+        },
+        {
+          "color_code": "018",
+          "quantity": 1
+        },
+        {
+          "color_code": "017",
+          "quantity": 1
+        }
+      ]
+    }
+  ],
+  "total_quantity": 256
+}

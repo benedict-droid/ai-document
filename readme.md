@@ -1,0 +1,1 @@
+python -m app.main test3.json output3.json
