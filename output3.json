@@ -1,165 +1,46 @@
 {
-  "order_number": null,
-  "order_date": "10.11.25",
-  "buyer_name": "Wäschepoint im Stöckle Outlet",
+  "order_number": "90-BST-000011288",
+  "order_date": "10.12.2025",
+  "buyer_name": "WiBU TextilPlus GmbH",
   "buyer_gln": null,
-  "buyer_address": "Wäschepoint GmbH & Co .KG.\nIm Stöckle Outlet\nPaderborner Tor 104\nIndustriestr. 32\n34414 Warburg\n71272 Renningen",
-  "supplier_name": "Biberna",
-  "supplier_id": null,
-  "delivery_address": null,
+  "buyer_address": "An der Strusbek 26 22926 Ahrensburg Deutschland",
+  "supplier_name": "SCHMÄNK H.U.W. GMBH & CO KG",
+  "supplier_id": "7067157",
+  "delivery_address": "Bodelschwingh-Heim Am Schloßpark gGmbH\nBodelschwinghstr. 2\n69469 Weinheim\nDeutschland",
   "delivery_gln": null,
   "items": [
     {
-      "article_id": null,
-      "supplier_article_id": "77144",
+      "article_id": "77145",
+      "supplier_article_id": "499480-223",
       "gtin": null,
-      "product_name": null,
-      "material": null,
-      "size_code": "040",
-      "dimensions": "100/200",
-      "quantity": null,
+      "product_name": "Spannbettlaken Fein-Jersey, 90x190-100x200cm, blau Rundumgummi, Farbe: blau, Maße: ca. 90 X 190 100 X 200 cm, Material: 50% Baumwolle / 50% Polyester, Waschbar: bis 95°C, Pflege: tumblerfest, chlorfest.",
+      "material": "50% Baumwolle / 50% Polyester",
+      "size_code": null,
+      "dimensions": "90x190-100x200cm",
+      "quantity": 50,
       "color_quantities": [
         {
-          "color_code": "001",
-          "quantity": 537
-        },
-        {
-          "color_code": "222",
-          "quantity": 569
-        },
-        {
-          "color_code": "546",
-          "quantity": 426
-        },
-        {
-          "color_code": "221",
-          "quantity": 555
-        },
-        {
-          "color_code": "433",
-          "quantity": 220
-        },
-        {
-          "color_code": "536",
-          "quantity": 173
-        },
-        {
-          "color_code": "429",
-          "quantity": 261
-        },
-        {
-          "color_code": "530",
-          "quantity": 140
-        },
-        {
-          "color_code": "547",
-          "quantity": 282
-        },
-        {
-          "color_code": "562",
-          "quantity": 324
-        },
-        {
-          "color_code": "544",
-          "quantity": 256
-        },
-        {
-          "color_code": "176",
-          "quantity": 332
-        },
-        {
-          "color_code": "542",
-          "quantity": 287
-        },
-        {
-          "color_code": "353",
-          "quantity": 549
-        },
-        {
-          "color_code": "290",
-          "quantity": 19
-        },
-        {
-          "color_code": "020",
-          "quantity": 18
-        },
-        {
-          "color_code": "017",
-          "quantity": 20
+          "color_code": "blau",
+          "quantity": 50
         }
       ]
     },
     {
-      "article_id": null,
-      "supplier_article_id": "12344",
+      "article_id": "77145",
+      "supplier_article_id": "499480-536",
       "gtin": null,
-      "product_name": "Frottee - Stretch",
-      "material": null,
-      "size_code": "040",
-      "dimensions": "100/200",
-      "quantity": 0,
-      "color_quantities": []
-    },
-    {
-      "article_id": null,
-      "supplier_article_id": "77866",
-      "gtin": null,
-      "product_name": "Jersey -Elastic",
-      "material": "97%Baumwolle 3% Elasthan",
-      "size_code": "340",
-      "dimensions": "100/200",
-      "quantity": 53,
+      "product_name": "Spannbettlaken Fein-Jersey, 90/190-100/200 cm Material: 50% Baumwolle, 50% Polyester Farbe: gelb Pflege: trocknerfest, chlorfeste Färbung, kochfest bei 95°C kochfester Rundumgummi",
+      "material": "50% Baumwolle, 50% Polyester",
+      "size_code": null,
+      "dimensions": "90/190-100/200 cm",
+      "quantity": 50,
       "color_quantities": [
         {
-          "color_code": "180",
-          "quantity": 2
-        },
-        {
-          "color_code": "426",
-          "quantity": 3
-        },
-        {
-          "color_code": "569",
-          "quantity": 6
-        },
-        {
-          "color_code": "546",
-          "quantity": 4
-        },
-        {
-          "color_code": "429",
-          "quantity": 4
-        }
-      ]
-    },
-    {
-      "article_id": null,
-      "supplier_article_id": "77640",
-      "gtin": null,
-      "product_name": "Boxspring-Spannbetttuch",
-      "material": "95% Baumwolle 5% Elasthan",
-      "size_code": "340",
-      "dimensions": "100/200 (25-40cm)",
-      "quantity": 26,
-      "color_quantities": [
-        {
-          "color_code": "545",
-          "quantity": 1
-        },
-        {
-          "color_code": "019",
-          "quantity": 0
-        },
-        {
-          "color_code": "018",
-          "quantity": 2
-        },
-        {
-          "color_code": "569",
-          "quantity": 5
+          "color_code": "gelb",
+          "quantity": 50
         }
       ]
     }
   ],
-  "total_quantity": 256
+  "total_quantity": 100
 }
